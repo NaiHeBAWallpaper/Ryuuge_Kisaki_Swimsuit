@@ -49,7 +49,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 let isVoicelinePlaying = false;
 
@@ -68,9 +69,9 @@ const AUDIO_DETAIL = [
                 "うむ、洗練されたのう。"
             ],
             English: [
-                "How does it look, Sensei?",
-                "The scenery that was once so overflowing with color has become—just like this.",
-                "Mm, it has become truly refined, hasn't it?"
+                "What do you think, Sensei?",
+                "Such colorful scenery, unfolding in front of us.",
+                "Hmm, how orderly."
             ],
             Chinese: [
                 "怎么样，老师。",
@@ -78,39 +79,41 @@ const AUDIO_DETAIL = [
                 "嗯，变得洗练多了呢。"
             ],
             TraditionalChinese: [
-                "怎麼樣，老師。",
-                " 曾經那般充滿色彩的景觀——如今就成了這副模樣。",
-                "嗯，變得洗練多了呢。"
+                "如何，老師。",
+                "那般絢麗多彩的景觀──如今成了這副模樣。",
+                "唔呣，愈發洗鍊了呢。"
             ],
             Korean: [
-                "어떻게 보이시죠?",
-                "한때 색채가 넘쳐나는 풍경은 이렇게 생겼습니다.",
-                "정말 정교해졌어요?"
-            ]
+                "어떤가, 선생.",
+                "그토록 다채로웠던 풍경이, 이렇게.",
+                "으음, 정갈해졌구나."
+            ],
+            Thai: ["เป็นอย่างไรเล่า ครู","ทิวทัศน์ที่เคยเต็มไปด้วยสีสัน บัดนี้มัน...","อืม ดูสะอาดตาขึ้นมากทีเดียว"]
         }
     },
     {
         dialog: {
             Japanese: [
                 "川、水、霧、山……。",
-                "傷して先生……其方だけが妾の目に映っておる。"
+                "そして先生……其方だけが妾の目に映っておる。"
             ],
             English: [
-                "The river, the water, the mist, the mountains...",
-                "And you, Sensei... you are the only one reflected in my eyes."
+                "The river, water, fog, and mountain peaks...",
+                "And you are the only sight that holds my gaze."
             ],
             Chinese: [
                 "山川、流水、薄雾、高山……。",
                 "还有老师……唯有你映照在妾身眼中。"
             ],
             TraditionalChinese: [
-                "山川、流水、薄霧、高山……。",
-                "還有老師……唯有你映照在妾身眼中。"
+                "河、水、霧、山……",
+                "以及老師……唯有汝映入妾身眼中。"
             ],
             Korean: [
-                "강, 물, 안개, 산...",
-                "그리고 сен세이 내 눈에 반사되는 유일한 사람이야"
-            ]
+                "강과 물, 안개와 산봉우리……",
+                "그리고 선생만이, 내 눈에는 들어올 뿐이다."
+            ],
+            Thai: ["สายน้ำ ลำธาร ม่านหมอก ยอดเขา...","ทว่ามีเพียงครูเท่านั้น ที่ปรากฏอยู่ในสายตาของเรา"]
         }
     },
     {
@@ -121,9 +124,9 @@ const AUDIO_DETAIL = [
                 "妾を、その両の瞳に閉じ込めておるかえ？"
             ],
             English: [
-                "What is reflected in those eyes of yours?",
-                "Amidst myself and this scenery...",
-                "Have you captured me entirely within those two eyes?"
+                "What is it that you see right now?",
+                "Here, amidst the scenery, with me.",
+                "Am I the only thing that's being etched in your eyes?"
             ],
             Chinese: [
                 "在你眼中映照着什么？",
@@ -131,15 +134,16 @@ const AUDIO_DETAIL = [
                 "你可曾将我的身影关进那双眼睛里？"
             ],
             TraditionalChinese: [
-                "在你眼中映照著什麼？",
-                "在我和這片良辰美景之中……。",
-                "你可曾將我的身影關進那雙眼睛裡？"
+                "汝的眼中映照著什麼呢？",
+                "在妾身與這片景色之中……",
+                "汝可曾將妾身，囚禁於那雙眼眸之中？"
             ],
             Korean: [
-                "당신의 눈에는 무엇이 반영되어 있습니까?",
-                "내 자신과 이 경관 사이에...",
-                "이 두 눈 안에 저를 완전히 잡았나요?"
-            ]
+                "그대의 눈에는 무엇이 비치고 있는가?",
+                "나와 같이, 이 풍경 중에서.",
+                "오롯이 나만이, 그대의 눈에 새겨지고 있는가?"
+            ],
+            Thai: ["แล้วในดวงตาของคุณ กำลังสะท้อนสิ่งใดอยู่เล่า?","ในบรรดาทิวทัศน์นี้ มีเพียงเรา","ที่สลักอยู่ในดวงตาของคุณ เช่นเดียวกับของเราหรือเปล่า?"]
         }
     },
     {
@@ -149,21 +153,22 @@ const AUDIO_DETAIL = [
                 "仙女は風に乗り――羽のように空を舞うのだと。"
             ],
             English: [
-                "Fufu... Have you ever heard of such a tale?",
-                "They say a celestial maiden rides upon the wind—soaring through the sky as light as a feather."
+                "Fufu... Have you heard this story before?",
+                "A celestial maiden rides upon the wind... And like a feather, dances across the heavens."
             ],
             Chinese: [
                 "呵呵……可曾听闻这样的故事？",
                 "仙女乘风而起——像羽毛一样在空中飞舞。"
             ],
             TraditionalChinese: [
-                "呵呵……可曾聽聞這樣的故事？",
-                "仙女乘風而起——像羽毛一樣在空中飛舞。"
+                "呵呵……汝是否曾聽聞這番逸事？",
+                "仙女乘著風──如羽翼般漫舞於天際。"
             ],
             Korean: [
-                "이런 이야기를 들어본 적 있어?",
-                "하늘 소녀가 바람을 타고 날아가며 깃털처럼 빛나는다고 합니다."
-            ]
+                "후훗…… 이러한 일화를 들어본 적 있느냐?",
+                "선녀는 바람을 타고…… 깃털처럼, 하늘을 춤춘다고 하지."
+            ],
+            Thai: ["ฮุฮุ... เคยได้ยิน เรื่องเล่าเช่นนี้หรือไม่?","ว่ากันว่านางฟ้าจะโต้สายลม... และร่ายรำอยู่บนท้องฟ้า ดุจดั่งขนนก"]
         }
     },
     {
@@ -174,9 +179,9 @@ const AUDIO_DETAIL = [
                 "妾を感じられるやもしれぬぞ？"
             ],
             English: [
-                "Close your eyes and take a deep breath, Sensei.",
-                "If you do, perhaps even there—",
-                "You might just be able to feel my presence."
+                "Now, take in a deep breath, Sensei.",
+                "You never know, in that split second...",
+                "You may feel me as well."
             ],
             Chinese: [
                 "闭上眼睛，试着吸一口气吧，老师。",
@@ -184,15 +189,16 @@ const AUDIO_DETAIL = [
                 "也能感觉到妾身的存在哦？"
             ],
             TraditionalChinese: [
-                "閉上眼睛，試著吸一口氣吧，老師。",
-                "這樣一來，或許連那裡——",
-                "也能感覺到妾身的存在哦？"
+                "試著閉上眼深吸一口氣吧，老師。",
+                "如此一來，在那之中──",
+                "或許能感受到妾身也說不定哦？"
             ],
             Korean: [
-                "눈을 감고 깊은 숨을 쉴 수 있어",
-                "만약 당신이 그렇게 한다면, 어쩌면 거기까지",
-                "내 존재를 느낄 수 있을지도 몰라"
-            ]
+                "자, 숨을 들이쉬어 보거라, 선생.",
+                "어쩌면 그 안에, 조금이라도.",
+                "나를 느낄 수 있을지 모르는 일이니까."
+            ],
+            Thai: ["เอาละ สูดลมหายใจเข้าสิ ครู","แม้จะเพียงแค่เล็กน้อย","แต่ครูอาจสัมผัสได้ถึง ตัวเราจากในนั้นก็เป็นได้"]
         }
     }
 ];
@@ -317,7 +323,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -492,6 +498,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -505,6 +521,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -514,7 +532,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
