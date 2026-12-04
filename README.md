@@ -1,3 +1,5 @@
+![Ryuuge Kisaki (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Ryuuge Kisaki (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
